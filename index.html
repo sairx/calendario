@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a0810">
+<title>24 razones para sonreír, Mi Davi ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="shortcut icon" href="icon.png" type="image/x-icon"> 
+</head>
+<body>
+<div id="corazones" aria-hidden="true"></div>
+<canvas id="nieve" aria-hidden="true"></canvas>
+<div class="luces" id="luces" aria-hidden="true"></div>
+
+<section id="inicio">
+  <div>
+    <div class="adorno" aria-hidden="true">✦ ♥ ✦</div>
+    <h1>Para mi princesa, Mi Davi ❤️</h1>
+    <p>Preparé algo especial para usted. Cada día encontrará una pequeña sorpresa que representa una parte de todo lo que siento por usted.</p>
+    <button id="empezar" class="boton" type="button">Descubrir mis sorpresas</button>
+  </div>
+</section>
+
+<main id="calendario" hidden>
+  <h2>24 razones para sonreír, Mi Davi ❤️</h2>
+  <p id="progreso" aria-live="polite"></p>
+  <div id="rejilla" class="rejilla"></div>
+  <button id="reiniciar" class="enlace" type="button">Volver a cerrar todos los regalos</button>
+</main>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="m-titulo">
+  <div class="hoja" id="hoja">
+    <button id="m-cerrar" class="cerrar" type="button" aria-label="Cerrar">✕</button>
+    <p id="m-tipo" class="tipo"></p>
+    <h3 id="m-titulo"></h3>
+    <div id="m-cuerpo"></div>
+  </div>
+</div>
+
+<noscript><p style="position:relative;z-index:9;padding:24px;text-align:center">Esta página necesita JavaScript para funcionar.</p></noscript>
+<script src="surprises.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
