@@ -1,0 +1,3 @@
+Guarda aquí tus fotos y videos (por ejemplo foto1.jpg, video1.mp4).
+Luego escribe la ruta en surprises.js, por ejemplo:  imagen: "assets/foto1.jpg"
+Consejo: reduce las fotos a menos de 1 MB cada una para que carguen rápido en el celular.
